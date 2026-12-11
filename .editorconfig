@@ -5,7 +5,8 @@ root = true
 [*]
 indent_style = space
 indent_size = 2
-end_of_line = lf #改行コード
+## 改行コード
+end_of_line = lf
 ## 行末スペースを削除
 trim_trailing_whitespace = true
 ## ファイル末尾を改行(gitでdiffがおかしくならないようにするため)
