@@ -110,6 +110,10 @@ prompt_pure_precustom() {
 # Pure読み込み
 # ------------------------------------------------------------------------------
 
+if [[ "$OSTYPE" == linux* ]]; then
+    fpath+=("$HOME/Project/pure")
+fi
+
 autoload -Uz promptinit
 promptinit
 prompt pure
